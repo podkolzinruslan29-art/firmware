@@ -102,7 +102,7 @@ void MainMenu::begin(void) {
         mainMenuGridColumns = 0;
     }
 
-    _currentIndex = loopOptions(options, MENU_TYPE_MAIN, "Main Menu", _currentIndex);
+    _currentIndex = loopOptions(options, MENU_TYPE_MAIN, "for ruha", _currentIndex);
 };
 
 /*********************************************************************
