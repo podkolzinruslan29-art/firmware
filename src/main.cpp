@@ -336,7 +336,7 @@ void boot_screen_anim() {
             drawn = true;
         }
 #if !defined(LITE_VERSION)
-        if (!boot_img && !drawn) {
+        if (!boot_img) {
             tft.fillScreen(0x0000);
             tft.setTextDatum(MC_DATUM);
             tft.setTextColor(0xFFFF, 0x0000);
