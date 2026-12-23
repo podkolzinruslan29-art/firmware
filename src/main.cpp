@@ -338,12 +338,16 @@ void boot_screen_anim() {
 #if !defined(LITE_VERSION)
         if (!boot_img) {
             tft.fillScreen(0x0000);
+            tft.setTextSize(3);
             tft.setTextDatum(MC_DATUM);
             tft.setTextColor(0xFFFF, 0x0000);
-            tft.drawString("RUHA", tftWidth / 2, (tftHeight / 2) - 24, 4);
+            tft.drawString("RUHA", tftWidth / 2, (tftHeight / 2) - 22, 1);
             tft.setTextColor(0xF800, 0x0000);
-            tft.drawString("HACK", tftWidth / 2, (tftHeight / 2) + 20, 4);
+            tft.drawString("HACK", tftWidth / 2, (tftHeight / 2) + 22, 1);
             tft.setTextDatum(TL_DATUM);
+            tft.setTextSize(1);
+            delay(2500);
+            break;
         }
 #endif
         if (check(AnyKeyPress)) // If any key or M5 key is pressed, it'll jump the boot screen
