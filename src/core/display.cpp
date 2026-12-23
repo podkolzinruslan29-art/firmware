@@ -1290,6 +1290,9 @@ void drawStatusBar() {
             bruceConfig.priColor
         );
     }
+    setTftDisplay(BORDER_PAD_X, BORDER_PAD_X, bruceConfig.priColor, FP, bruceConfig.bgColor);
+    tft.print("for ruha");
+    return;
 
     if (clock_set) {
         setTftDisplay(BORDER_PAD_X, BORDER_PAD_X, bruceConfig.priColor, FP, bruceConfig.bgColor);
